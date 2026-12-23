@@ -1,0 +1,33 @@
+VORES ULTRA LİSANS (Sürüm 1.0)
+Telif Hakkı © 2026 Vores. Tüm hakları saklıdır.
+
+Bu lisans; VoresClient'ın kaynak kodunu, derlenmiş dosyalarını, arayüz tasarımını,
+animasyonlarını, logosunu ve adını ("Yazılım") kapsar.
+
+1. İZİN VERİLEN
+Yazılımın, hak sahibinden veya onun yetkilendirdiği kanaldan alınan bir kopyasını
+yalnızca kişisel ve ticari olmayan amaçla kendi cihazınızda kullanabilirsiniz.
+
+2. YAZILI İZİN OLMADAN YASAK OLANLAR
+a) Satmak, kiralamak, ödünç vermek, alt lisans vermek veya ücretli pakete, üyeliğe,
+   sunucu avantajına ya da reklam/bağış şartlı indirmeye dahil etmek.
+b) Kopyalamak, paylaşmak, yeniden yüklemek veya dağıtmak.
+c) Değiştirmek, türev çalışma üretmek, kaynak koda dönüştürmek (yürürlükteki
+   hukukun açıkça izin verdiği haller hariç).
+d) Kodu, tasarımı veya bir bölümünü başka bir projede kullanmak.
+e) Adı, logoyu veya bu lisans ve telif bildirimlerini değiştirmek ya da kaldırmak;
+   Yazılımı kendinize aitmiş gibi göstermek.
+
+3. İHLAL
+Koşullara uyulmazsa kullanım izni kendiliğinden sona erer; tüm kopyalar silinmelidir.
+Hak sahibi, 5846 sayılı Fikir ve Sanat Eserleri Kanunu ve ilgili mevzuattan doğan
+haklarını saklı tutar.
+
+4. ÜÇÜNCÜ TARAFLAR
+Bu lisans üçüncü taraf bileşenleri kapsamaz. Poppins yazı tipi SIL OFL ile
+lisanslıdır (assets/voresclient/font/OFL.txt). Minecraft ve Fabric kendi sahiplerine
+ve lisanslarına tabidir. VoresClient, Mojang veya Microsoft ile bağlantılı değildir.
+
+5. GARANTİ
+Yazılım "olduğu gibi" sunulur; yasaların izin verdiği ölçüde hiçbir garanti verilmez
+ve doğabilecek zararlardan hak sahibi sorumlu tutulamaz.

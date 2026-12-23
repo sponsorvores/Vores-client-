@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "voresclient",
+  "version": "${version}",
+  "name": "VoresClient",
+  "description": "VoresClient: ekran göstergeleri, görsel ve yardımcı modüller",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.vores.VoresClient"
+    ]
+  },
+  "mixins": [
+    "voresclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "icon": "assets/voresclient/icon.png",
+  "license": "VORES Ultra Lisans (Tüm hakları saklıdır)",
+  "authors": [
+    "Vores"
+  ]
+}

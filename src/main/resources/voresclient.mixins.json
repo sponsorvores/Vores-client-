@@ -1,0 +1,4 @@
+{ "required": true, "package": "me.vores.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["MouseMixin", "GameRendererMixin", "OverlayMixin", "InGameHudMixin", "BossBarMixin",
+             "LightmapMixin", "WorldMixin", "PlayerMixin", "ChatMixin", "HeldItemMixin", "ParticleMixin"],
+  "injectors": { "defaultRequire": 1 } }
